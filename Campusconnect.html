@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CampusConnect | Buy, Sell, Connect – All Within Your Campus 🚀</title>
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Nunito:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="styles/global.css">
+    <link rel="stylesheet" href="styles/components.css">
+    <link rel="stylesheet" href="styles/animations.css">
+</head>
+<body>
+    <!-- Dynamic Background -->
+    <div class="dynamic-bg">
+        <div class="gradient-bg"></div>
+        <div class="floating-shapes"></div>
+    </div>
+    
+    <!-- Interactive Cursor Effect -->
+    <div class="cursor-effect"></div>
+    
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <h1>CampusConnect</h1>
+                <span class="beta-tag">Beta</span>
+            </div>
+            <nav class="nav">
+                <ul>
+                    <li><a href="#" class="nav-link active">Home</a></li>
+                    <li><a href="#" class="nav-link">Marketplace</a></li>
+                    <li><a href="#" class="nav-link">Lost & Found</a></li>
+                    <li><a href="#" class="nav-link">Swap/Exchange</a></li>
+                    <li><a href="#" class="nav-link">Services</a></li>
+                    <li><a href="#" class="nav-link">Polls</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <button class="theme-toggle" id="themeToggle">
+                    <span class="sun">☀️</span>
+                    <span class="moon">🌙</span>
+                </button>
+                <button class="btn-login">Login</button>
+                <button class="btn-signup">Sign Up Free</button>
+            </div>
+            <button class="mobile-menu-toggle" id="mobileMenuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">Buy, Sell, Connect – All Within Your Campus <span class="rocket">🚀</span></h1>
+                <p class="hero-subtitle">The ultimate platform for students to trade, find lost items, offer services, and connect with campus community.</p>
+                
+                <div class="search-container">
+                    <div class="search-bar">
+                        <input type="text" placeholder="Search books, cycles, lab coats..." class="search-input">
+                        <button class="search-btn">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M21 21L16.514 16.506L21 21ZM19 10.5C19 15.194 15.194 19 10.5 19C5.806 19 2 15.194 2 10.5C2 5.806 5.806 2 10.5 2C15.194 2 19 5.806 19 10.5Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="hero-stats">
+                    <div class="stat">
+                        <span class="stat-number">10k+</span>
+                        <span class="stat-label">Active Students</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">5k+</span>
+                        <span class="stat-label">Listings</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">98%</span>
+                        <span class="stat-label">Satisfaction</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section class="categories">
+        <div class="container">
+            <h2 class="section-title">Explore CampusConnect</h2>
+            <div class="categories-grid">
+                <div class="category-card" data-category="used-goods">
+                    <div class="category-icon">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M20 7H4V5H20V7Z" fill="currentColor"/>
+                            <path d="M4 9H20V19C20 20.1 19.1 21 18 21H6C4.9 21 4 20.1 4 19V9Z" fill="currentColor"/>
+                            <path d="M8 11H6V13H8V11Z" fill="currentColor"/>
+                        </svg>
+                    </div>
+                    <h3>Used Goods</h3>
+                    <p>Textbooks, electronics, furniture and more</p>
+                </div>
+                
+                <div class="category-card" data-category="digital-goods">
+                    <div class="category-icon">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M12 2C6.48 2 2 6.48 2 12C2 17.52 6.48 22 12 22C17.52 22 22 17.52 22 12C22 6.48 17.52 2 12 2ZM12 20C7.59 20 4 16.41 4 12C4 7.59 7.59 4 12 4C16.41 4 20 7.59 20 12C20 16.41 16.41 20 12 20Z" fill="currentColor"/>
+                            <path d="M16.59 7.58L10 14.17L7.41 11.59L6 13L10 17L18 9L16.59 7.58Z" fill="currentColor"/>
+                        </svg>
+                    </div>
+                    <h3>Digital Goods</h3>
+                    <p>Software, eBooks, design assets</p>
+                </div>
+                
+                <div class="category-card" data-category="lost-found">
+                    <div class="category-icon">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M12 2C8.13 2 5 5.13 5 9C5 14.25 12 22 12 22C12 22 19 14.25 19 9C19 5.13 15.87 2 12 2ZM12 11.5C10.62 11.5 9.5 10.38 9.5 9C9.5 7.62 10.62 6.5 12 6.5C13.38 6.5 14.5 7.62 14.5 9C14.5 10.38 13.38 11.5 12 11.5Z" fill="currentColor"/>
+                        </svg>
+                    </div>
+                    <h3>Lost & Found</h3>
+                    <p>Find your lost items or help others</p>
+                </div>
+                
+                <div class="category-card" data-category="swap-exchange">
+                    <div class="category-icon">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M6.99 11L3 15L6.99 19V16H14V14H6.99V11ZM21 9L17.01 5V8H10V10H17.01V13L21 9Z" fill="currentColor"/>
+                        </svg>
+                    </div>
+                    <h3>Swap/Exchange</h3>
+                    <p>Trade items without cash</p>
+                </div>
+                
+                <div class="category-card" data-category="services">
+                    <div class="category-icon">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M19 3H14.82C14.4 1.84 13.3 1 12 1C10.7 1 9.6 1.84 9.18 3H5C3.9 3 3 3.9 3 5V19C3 20.1 3.9 21 5 21H19C20.1 21 21 20.1 21 19V5C21 3.9 20.1 3 19 3ZM12 3C12.55 3 13 3.45 13 4C13 4.55 12.55 5 12 5C11.45 5 11 4.55 11 4C11 3.45 11.45 3 12 3ZM7 7H17V5H7V7ZM17 17H7V15H17V17ZM17 13H7V11H17V13Z" fill="currentColor"/>
+                        </svg>
+                    </div>
+                    <h3>Services</h3>
+                    <p>Tutoring, repairs, photography</p>
+                </div>
+                
+                <div class="category-card" data-category="freelance-jobs">
+                    <div class="category-icon">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M20 6H16V4C16 2.89 15.11 2 14 2H10C8.89 2 8 2.89 8 4V6H4C2.89 6 2.01 6.89 2.01 8L2 19C2 20.11 2.89 21 4 21H20C21.11 21 22 20.11 22 19V8C22 6.89 21.11 6 20 6ZM10 4H14V6H10V4ZM20 19H4V8H20V19Z" fill="currentColor"/>
+                        </svg>
+                    </div>
+                    <h3>Freelance Jobs</h3>
+                    <p>Find gigs or hire talent</p>
+                </div>
+                
+                <div class="category-card" data-category="polls-confessions">
+                    <div class="category-icon">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M19 3H5C3.9 3 3 3.9 3 5V19C3 20.1 3.9 21 5 21H19C20.1 21 21 20.1 21 19V5C21 3.9 20.1 3 19 3ZM19 19H5V5H19V19ZM7 10H9V17H7V10ZM11 7H13V17H11V7ZM15 13H17V17H15V13Z" fill="currentColor"/>
+                        </svg>
+                    </div>
+                    <h3>Polls & Confessions</h3>
+                    <p>Share anonymously or vote</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Listings -->
+    <section class="featured-listings">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Trending on Campus</h2>
+                <a href="#" class="view-all">View All</a>
+            </div>
+            
+            <div class="listings-carousel">
+                <div class="listing-card">
+                    <div class="listing-image">
+                        <img src="https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" alt="Calculus Textbook">
+                        <span class="listing-badge">Used Goods</span>
+                    </div>
+                    <div class="listing-content">
+                        <h3>Calculus Textbook - 12th Edition</h3>
+                        <p class="listing-price">$25</p>
+                        <div class="listing-meta">
+                            <span class="seller">Sarah J.</span>
+                            <span class="time">2 hours ago</span>
+                        </div>
+                    </div>
+                    <div class="listing-actions">
+                        <button class="btn-favorite">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M12 21.35L10.55 20.03C5.4 15.36 2 12.28 2 8.5C2 5.42 4.42 3 7.5 3C9.24 3 10.91 3.81 12 5.09C13.09 3.81 14.76 3 16.5 3C19.58 3 22 5.42 22 8.5C22 12.28 18.6 15.36 13.45 20.04L12 21.35Z" fill="currentColor"/>
+                            </svg>
+                        </button>
+                        <button class="btn-contact">Contact</button>
+                    </div>
+                </div>
+                
+                <div class="listing-card">
+                    <div class="listing-image">
+                        <img src="https://images.unsplash.com/photo-1560769684-55015d68f32c?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" alt="Graphic Calculator">
+                        <span class="listing-badge">Used Goods</span>
+                    </div>
+                    <div class="listing-content">
+                        <h3>TI-84 Plus Graphing Calculator</h3>
+                        <p class="listing-price">$45</p>
+                        <div class="listing-meta">
+                            <span class="seller">Mike T.</span>
+                            <span class="time">1 day ago</span>
+                        </div>
+                    </div>
+                    <div class="listing-actions">
+                        <button class="btn-favorite">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M12 21.35L10.55 20.03C5.4 15.36 2 12.28 2 8.5C2 5.42 4.42 3 7.5 3C9.24 3 10.91 3.81 12 5.09C13.09 3.81 14.76 3 16.5 3C19.58 3 22 5.42 22 8.5C22 12.28 18.6 15.36 13.45 20.04L12 21.35Z" fill="currentColor"/>
+                            </svg>
+                        </button>
+                        <button class="btn-contact">Contact</button>
+                    </div>
+                </div>
+                
+                <div class="listing-card">
+                    <div class="listing-image">
+                        <img src="https://images.unsplash.com/photo-1589998059171-988d887df646?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" alt="Bicycle">
+                        <span class="listing-badge">Swap/Exchange</span>
+                    </div>
+                    <div class="listing-content">
+                        <h3>Mountain Bike - Good Condition</h3>
+                        <p class="listing-price">Trade for laptop</p>
+                        <div class="listing-meta">
+                            <span class="seller">Alex R.</span>
+                            <span class="time">3 days ago</span>
+                        </div>
+                    </div>
+                    <div class="listing-actions">
+                        <button class="btn-favorite">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M12 21.35L10.55 20.03C5.4 15.36 2 12.28 2 8.5C2 5.42 4.42 3 7.5 3C9.24 3 10.91 3.81 12 5.09C13.09 3.81 14.76 3 16.5 3C19.58 3 22 5.42 22 8.5C22 12.28 18.6 15.36 13.45 20.04L12 21.35Z" fill="currentColor"/>
+                            </svg>
+                        </button>
+                        <button class="btn-contact">Contact</button>
+                    </div>
+                </div>
+                
+                <div class="listing-card">
+                    <div class="listing-image">
+                        <img src="https://images.unsplash.com/photo-1551434678-e076c223a692?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" alt="Tutoring Service">
+                        <span class="listing-badge">Services</span>
+                    </div>
+                    <div class="listing-content">
+                        <h3>Math Tutoring - All Levels</h3>
+                        <p class="listing-price">$15/hour</p>
+                        <div class="listing-meta">
+                            <span class="seller">Dr. Wilson</span>
+                            <span class="time">1 week ago</span>
+                        </div>
+                    </div>
+                    <div class="listing-actions">
+                        <button class="btn-favorite">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M12 21.35L10.55 20.03C5.4 15.36 2 12.28 2 8.5C2 5.42 4.42 3 7.5 3C9.24 3 10.91 3.81 12 5.09C13.09 3.81 14.76 3 16.5 3C19.58 3 22 5.42 22 8.5C22 12.28 18.6 15.36 13.45 20.04L12 21.35Z" fill="currentColor"/>
+                            </svg>
+                        </button>
+                        <button class="btn-contact">Contact</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Polls & Confessions Preview -->
+    <section class="polls-preview">
+        <div class="container">
+            <h2 class="section-title">Latest Campus Buzz</h2>
+            
+            <div class="polls-grid">
+                <div class="poll-card">
+                    <div class="poll-header">
+                        <h3>Best Coffee Spot on Campus?</h3>
+                        <span class="poll-badge">Poll</span>
+                    </div>
+                    <div class="poll-options">
+                        <div class="poll-option">
+                            <span class="option-text">Starbucks</span>
+                            <div class="option-bar">
+                                <div class="option-fill" style="width: 45%"></div>
+                            </div>
+                            <span class="option-percent">45%</span>
+                        </div>
+                        <div class="poll-option">
+                            <span class="option-text">Library Cafe</span>
+                            <div class="option-bar">
+                                <div class="option-fill" style="width: 30%"></div>
+                            </div>
+                            <span class="option-percent">30%</span>
+                        </div>
+                        <div class="poll-option">
+                            <span class="option-text">Student Union</span>
+                            <div class="option-bar">
+                                <div class="option-fill" style="width: 25%"></div>
+                            </div>
+                            <span class="option-percent">25%</span>
+                        </div>
+                    </div>
+                    <div class="poll-footer">
+                        <div class="poll-stats">
+                            <span>128 votes</span>
+                            <span>12 hours left</span>
+                        </div>
+                        <button class="btn-vote">Vote</button>
+                    </div>
+                </div>
+                
+                <div class="confession-card">
+                    <div class="confession-header">
+                        <h3>Anonymous Confession</h3>
+                        <span class="confession-badge">Confession</span>
+                    </div>
+                    <div class="confession-content">
+                        <p>"I've been using the same pen since freshman year and it's still going strong. It's seen me through all my exams. We have a bond now."</p>
+                    </div>
+                    <div class="confession-footer">
+                        <div class="reaction-buttons">
+                            <button class="btn-like">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M14 6L15.57 7.57C16.05 8.05 16.29 8.71 16.24 9.38L16 12.63C15.91 13.95 14.82 15 13.5 15H9C8.45 15 8 14.55 8 14V9C8 8.45 8.45 8 9 8H12.5C12.78 8 13.05 7.94 13.3 7.83L14 6ZM5 9V14C5 14.55 5.45 15 6 15H7V8H6C5.45 8 5 8.45 5 9Z" fill="currentColor"/>
+                                </svg>
+                                <span>42</span>
+                            </button>
+                            <button class="btn-dislike">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M10 18L8.43 16.43C7.95 15.95 7.71 15.29 7.76 14.62L8 11.37C8.09 10.05 9.18 9 10.5 9H15C15.55 9 16 9.45 16 10V15C16 15.55 15.55 16 15 16H11.5C11.22 16 10.95 16.06 10.7 16.17L10 18ZM19 15V10C19 9.45 18.55 9 18 9H17V16H18C18.55 16 19 15.55 19 15Z" fill="currentColor"/>
+                                </svg>
+                                <span>3</span>
+                            </button>
+                        </div>
+                        <span class="confession-time">5 hours ago</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Join Your Campus Community – Free Forever!</h2>
+                <p>Connect with thousands of students, buy and sell items safely, and make campus life easier.</p>
+                <button class="cta-button">Sign Up Now</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>CampusConnect</h3>
+                    <p>Making campus life simpler, one connection at a time.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link">Instagram</a>
+                        <a href="#" class="social-link">Twitter</a>
+                        <a href="#" class="social-link">Facebook</a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Explore</h4>
+                    <ul>
+                        <li><a href="#">Marketplace</a></li>
+                        <li><a href="#">Lost & Found</a></li>
+                        <li><a href="#">Services</a></li>
+                        <li><a href="#">Polls & Confessions</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="#">Help Center</a></li>
+                        <li><a href="#">Safety Tips</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="#">Report Issue</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Community Guidelines</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2023 CampusConnect. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="scripts/cursor-effects.js"></script>
+    <script src="scripts/components.js"></script>
+    <script src="scripts/main.js"></script>
+</body>
+</html>
